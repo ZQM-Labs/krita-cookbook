@@ -82,6 +82,10 @@ krita-cookbook/
 
 The examples workflow uses Node.js 20 to run the sprite/palette contract test in `examples/01-first-sprite`. It validates the documented source structure, not rasterization in Krita, exported PNG dimensions, color appearance, transparency, animation, or engine import. Open the SVG in Krita and follow the pattern README's export contract before treating an asset as usable in a game.
 
+## Coordinate reference systems and spatial semantics
+
+Not applicable to the documented scope: this repository provides creative-application workflows and asset-authoring patterns, not a geospatial data-processing contract. Any spatial coordinates embedded in a game or asset format require their own documented reference and axis conventions.
+
 ## Data provenance and licensing
 
 The first pattern provides a source SVG and palette fixture; it does not include third-party art or a complete game asset pack. Record origin, license, attribution, color profile, and modifications for future brushes, textures, fonts, and imported artwork. Repository code and fixture are MIT-licensed; Krita and third-party assets retain their own terms.
@@ -107,3 +111,7 @@ Maintained independently by ZQM Labs. The sprite contract uses Node.js 20; the e
 ## Contributing
 
 A contributing guide lands with the first pattern pass. Report security issues to <zqmcomputing@gmail.com> — please do not open a public issue for those.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
