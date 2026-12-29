@@ -37,15 +37,6 @@ Game developers and artists producing 2D game art in Krita, especially sprites a
 - Synthetic reference art for the examples
 - A game client that can load the exported PNG/WebP art
 
-## Patterns
-
-| # | Example | Status | What it demonstrates |
-|---|---------|--------|----------------------|
-| 01 | `01-first-sprite` | Implemented source/manifest | Transparent lantern SVG source, shared palette, intended PNG/WebP export sizes, and automated contract checks |
-| 02 | `02-texture-workflows` | Planned | Seamless textures and tileable surfaces for game worlds |
-| 03 | `03-animation-frames` | Planned | Frame-by-frame sprite animation with onion skin and export |
-| 04 | `04-palette-pipeline` | Planned | Palettes, brushes, and export presets shared across a game's art set |
-
 ## Quickstart
 
 Requires Node.js 20+ for the source contract tests:
@@ -56,6 +47,15 @@ npm test
 ```
 
 Open `examples/01-first-sprite/lantern.svg` in Krita to rasterize and edit the source. See that pattern's README for the intended export contract and limitations.
+
+## Examples / Patterns
+
+| # | Example | Status | What it demonstrates |
+|---|---------|--------|----------------------|
+| 01 | `01-first-sprite` | Implemented source/manifest | Transparent lantern SVG source, shared palette, intended PNG/WebP export sizes, and automated contract checks |
+| 02 | `02-texture-workflows` | Planned | Seamless textures and tileable surfaces for game worlds |
+| 03 | `03-animation-frames` | Planned | Frame-by-frame sprite animation with onion skin and export |
+| 04 | `04-palette-pipeline` | Planned | Palettes, brushes, and export presets shared across a game's art set |
 
 ## Repository layout
 
@@ -76,7 +76,6 @@ krita-cookbook/
 
 - First pattern pass: first sprite (01), then texture workflows (02)
 - Second pass: animation frames (03) and palette pipeline (04)
-
 
 ## Validation
 
