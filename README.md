@@ -48,6 +48,10 @@ npm test
 
 Open `examples/01-first-sprite/lantern.svg` in Krita to rasterize and edit the source. See that pattern's README for the intended export contract and limitations.
 
+## Guides
+
+- [Sprite export and validation](docs/sprite-export-and-validation.md) — source-first workflow, transparency and edge quality, format variants, and the validation sequence.
+
 ## Examples / Patterns
 
 | # | Example | Status | What it demonstrates |
